@@ -19,6 +19,7 @@ Règles **génériques** accumulées en pilotant des sites via CDP : technique b
 - [overlays_intercept_clicks.md](overlays_intercept_clicks.md) — fermer chats/popups/cookies qui captent les clics.
 - [close_blocking_dialogs.md](close_blocking_dialogs.md) — fermer les dialogs sans éditeur avant le composer.
 - [gmail_alias_send.md](gmail_alias_send.md) — envoyer depuis un alias Gmail (vrai clic souris CDP).
+- [background_tab_bringtofront.md](background_tab_bringtofront.md) — `bringToFront` avant d'évaluer un onglet en arrière-plan (sinon timeout WS).
 
 ### Anti-bot / comportement
 - [human_pacing.md](human_pacing.md) — rester humain : délais variables, plafonds, une action à la fois.
