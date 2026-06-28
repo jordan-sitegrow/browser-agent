@@ -1,0 +1,32 @@
+# === MÉMOIRE LOCALE — ne JAMAIS pousser (données propres à chaque utilisateur) ===
+memory/
+
+# Profil Chrome dédié (local, jamais versionné)
+.chrome-profile/
+
+# Secrets (aucun ne doit aller dans cette repo publique)
+.env
+.env.*
+!.env.example
+
+# Claude Code — état local
+.claude/settings.local.json
+.claude/worktrees/
+.claude/projects/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Fichiers temporaires / captures
+cache/
+*.png
+scratchpad/
+
+# OS / éditeurs
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
